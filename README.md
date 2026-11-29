@@ -297,7 +297,7 @@ The `original-web` directory contains the original browser-game implementation.
 | Java Compatibility | Java 17 |
 | Kotlin | 2.0.21 |
 | Application ID | `com.kebabclicker.app` |
-| Current Version | 2.0 |
+| Current Version | 0.1.0 BETA |
 
 ---
 
