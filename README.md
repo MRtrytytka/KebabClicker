@@ -355,9 +355,9 @@ Install it on your Android device and start playing!
 
 The following are potential future improvements, not claims about currently implemented functionality.
 
-- [ ] Complete English localization.
-- [ ] Additional seasonal events.
-- [ ] Christmas event and exclusive Christmas rewards.
+- [✓] Complete English localization.
+- [✓] Additional seasonal events.
+- [✓] Christmas event and exclusive Christmas rewards.
 - [ ] More upgrades and restaurant buildings.
 - [ ] Additional achievements.
 - [ ] More collectible kebab skins.
