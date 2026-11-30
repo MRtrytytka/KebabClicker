@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="pl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebab Clicker - PC edition</title>
+    <link rel="stylesheet" href="styles.css">
+<script defer="" data-domain="kebab-clicker.tiiny.site" src="js/plausible.js"></script><script type="text/javascript" src="js/ad-script.js"></script><meta property="og:url" content="https://kebab-clicker.tiiny.site/" data-id="th-modified"><meta property="og:type" content="website" data-id="th-modified"></head>
+<body>
+    <div class="creator-btn">
+        <a href="https://www.tiktok.com/@mrtrytytka_" target="_blank">
+            <span class="tiktok-icon">🎵</span> 🎬 Twórca
+        </a>
+    </div>
+    
+    <div class="achievements-btn">
+        <button id="achievementsButton" class="achievements-icon-btn" title="Pokaż osiągnięcia">🏆</button>
+    </div>
+
+    <div class="container">
+        <h1>🌯 Kebab Clicker 🌯</h1>
+        
+        
+        <div class="card halloween-card" id="halloweenEvent" style="display: none;">
+            <h2>🎃 EVENT HALLOWEEN (11.10 - 1.11)</h2>
+            <p>⏰ Pozostały czas: <span id="halloweenTimeLeft"></span></p>
+            <div class="progress-bar">
+                <div id="halloweenProgressBar" class="halloween-progress"></div>
+            </div>
+            <p>🍬 Cukierki: <span id="candies">0</span></p>
+            <p>👻 Zadania: <span id="halloweenQuests">0/5</span></p>
+            <button id="halloweenShopButton" class="halloween-btn">🛒 Sklep Halloween</button>
+        </div>
+        
+        <div class="game-status">
+            <p>💰 Punkty: <span id="points">0</span></p>
+            <p>🔄 Rebirth: <span id="rebirthPoints">0</span></p>
+            <p>⭐ Prestiż: <span id="prestigePoints">0</span></p>
+            <p>📈 Bonus prestiżu: <span id="prestigeBonus">0%</span></p>
+            <p id="weatherStatus">🌤️ Pogoda: Słonecznie</p>
+            <p id="dayNightStatus">☀️ Dzień</p>
+        </div>
+        
+        <div class="kebab-container">
+            <button id="kebab" title="Klikaj, aby zdobywać punkty!">
+                <span id="kebabIcon" role="img" aria-label="Kebab">🌯</span>
+            </button>
+        </div>
+        
+        <div id="treasurePopup" class="treasure-popup" style="display: none;">
+            <p id="treasureMessage">🎁</p>
+            <button id="claimTreasure">🎯 Odbierz</button>
+        </div>
+
+        <div class="card event-card" id="eventProgress" style="display: none;">
+            <h3>🎪 Wydarzenie: <span id="eventName"></span></h3>
+            <p>⏰ Czas: <span id="eventTime"></span></p>
+            <div class="progress-bar"><div id="eventProgressBar"></div></div>
+            <p>🏅 Punkty Wydarzenia: <span id="eventPoints">0</span></p>
+            <button id="eventShopButton" class="event-btn" title="Sklep wydarzeń">🛒 Sklep Wydarzeń</button>
+        </div>
+
+        <div class="card">
+            <button id="restaurantButton" class="restaurant-btn" disabled="" title="Odblokuj za 10 000 punktów">🍽️ Restauracja (10,000💰)</button>
+            <button id="rebirthButton" class="rebirth-btn" disabled="" title="Reset za 1 punkt rebirthu (5000 pkt)">🔄 Rebirth (5,000💰)</button>
+            <button id="prestigeButton" class="prestige-btn" disabled="" title="Reset za 10 punktów rebirthu">⭐ Prestiż (10🔄)</button>
+        </div>
+
+        <div class="card upgrades-card">
+            <h2>⚡ Ulepszenia</h2>
+            <button id="upgrade1" class="upgrade-btn" title="+1 punkt za kliknięcie">🍖 Dodatkowa porcja (10💰)</button>
+            <button id="upgrade2" class="upgrade-btn" title="+5 punktów za kliknięcie">🧀 Sos czosnkowy (50💰)</button>
+            <button id="upgrade3" class="upgrade-btn" title="+10 punktów za kliknięcie">🍔 Podwójna porcja (100💰)</button>
+            <button id="upgrade4" class="upgrade-btn" title="+20 punktów za kliknięcie">🍟 Frytki (200💰)</button>
+            <button id="upgrade5" class="upgrade-btn" title="+50 punktów za kliknięcie">👨‍👩‍👧 Menu rodzinne (500💰)</button>
+            <button id="upgrade6" class="upgrade-btn" title="+100 punktów za kliknięcie">🌯 Kebab gigant (1,000💰)</button>
+            <button id="autoClicker" class="upgrade-btn" title="+1 punkt/s automatycznie">🤖 Autoklik (1,000💰)</button>
+        </div>
+
+        <div class="card stats-card">
+            <h2>📊 Statystyki</h2>
+            <p>👆 Kliknięcia: <span id="clickCount">0</span></p>
+            <p>🏆 Łącznie punktów: <span id="totalPoints">0</span></p>
+            <p>🌟 Złote kebaby: <span id="goldenKebabs">0</span></p>
+            <p>💎 Legendarne kebaby: <span id="legendaryKebabs">0</span></p>
+        </div>
+
+        <div class="card footer-card">
+            <p>🔧 Wersja 1.4</p>
+            <p>👨‍💻 Stworzył MRtytytka</p>
+            <button id="resetButton" class="reset-btn" title="Resetuje grę">🗑️ Reset Gry</button>
+            <div class="codes">
+                <h2>🎫 Kody</h2>
+                <input type="text" id="codeInput" placeholder="🔑 Wpisz kod">
+                <button id="redeemCodeButton" class="modal-btn">✅ Zrealizuj Kod</button>
+                <p id="codeMessage" class="code-message"></p>
+                <p class="social-hint">📢 Kody znajdziesz na moich social mediach! 🎬</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="goldenKebab" class="golden-kebab" style="display: none;" title="Bonusowe punkty!">🌟🍢</div>
+    <div id="legendaryKebab" class="legendary-kebab" style="display: none;" title="Ultra bonus!">💎🌯</div>
+
+    
+    <div id="pumpkinKebab" class="halloween-kebab pumpkin" style="display: none;" title="Dyniowy kebab!">🎃🍢</div>
+    <div id="ghostKebab" class="halloween-kebab ghost" style="display: none;" title="Kebab-duch!">👻🍢</div>
+    <div id="vampireKebab" class="halloween-kebab vampire" style="display: none;" title="Wampirzy kebab!">🧛🍢</div>
+
+    
+    <div id="halloweenBoss" class="halloween-boss" style="display: none;">
+        <div class="boss-content">
+            <h3>🎃 STRASZNY KEBAB BOSS! 🎃</h3>
+            <div class="boss-health">
+                <div class="boss-health-bar">
+                    <div id="bossHealthBar" class="boss-health-fill"></div>
+                </div>
+                <span id="bossHealthText">10000/10000</span>
+            </div>
+            <button id="attackBoss" class="boss-attack-btn">⚔️ Atakuj!</button>
+        </div>
+    </div>
+
+    
+    <div id="newsModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎉 Kebab Clicker v1.4! 🎊</h2>
+            </div>
+            <p>🚀 Nowości:</p>
+            <ul>
+                <li>🏆 System Osiągnięć</li>
+                <li>⭐ System Prestiżu</li>
+                <li>💎 Legendarne Kebaby</li>
+                <li>⚔️ Nowe Wyzwania</li>
+                <li>✨ Efekty cząsteczkowe</li>
+				<li>‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ </li>
+				<li>👻Update Halloweenowy</li>
+				<li>🎃Od 11 Października</li>
+				<li>🍬Do 1 Listopada</li>
+            </ul>
+            <button id="closeModal" class="modal-btn">🎮 Zaczynamy!</button>
+        </div>
+    </div>
+
+    <div id="restaurantModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🏪 Restauracja</h2>
+                <span class="close" id="closeRestaurantModal">❌</span>
+            </div>
+            <button id="chefUpgrade" class="restaurant-upgrade-btn" title="+5 pkt/s">👨‍🍳 Kucharz (500💰)</button>
+            <button id="waiterUpgrade" class="restaurant-upgrade-btn" title="+10% kliknięć">🍽️ Kelner (1,000💰)</button>
+            <button id="deliveryUpgrade" class="restaurant-upgrade-btn" title="+20 pkt za Złoty Kebab">🚚 Dostawca (2,000💰)</button>
+        </div>
+    </div>
+
+    <div id="eventShopModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🛒 Sklep Wydarzeń</h2>
+                <span class="close" id="closeEventShopModal">❌</span>
+            </div>
+            <div id="eventShopItems"></div>
+        </div>
+    </div>
+
+    <div id="halloweenShopModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎃 Sklep Halloween</h2>
+                <span class="close" id="closeHalloweenShop">❌</span>
+            </div>
+            <div class="halloween-shop-stats">
+                <p>🍬 Cukierki: <span id="candyCount">0</span></p>
+                <p>👻 Duchy pokonane: <span id="ghostsDefeated">0</span></p>
+            </div>
+            <div id="halloweenShopItems"></div>
+        </div>
+    </div>
+
+    <div id="achievementsModal" class="modal achievements-modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🏆 Osiągnięcia</h2>
+                <span class="close" id="closeAchievementsModal">❌</span>
+            </div>
+            <div class="achievements-list-container">
+                <div id="achievementsList"></div>
+            </div>
+        </div>
+    </div>
+
+   
+	
+	<div id="achievementsModal" class="modal">
+    <div class="modal-content">
+        <div class="achievements-header">
+            <h2>🏆 Osiągnięcia</h2>
+            <span class="close" id="closeAchievementsModal">×</span>
+        </div>
+        <div class="achievement-stats">
+            <p id="achievementsUnlocked">Odblokowano: 0/12</p>
+            <div class="progress-bar">
+                <div id="achievementsProgressFill" class="progress-fill"></div>
+                <div id="achievementsProgressText" class="progress-text">0%</div>
+            </div>
+        </div>
+        <div class="achievements-list-container">
+            <div class="achievements-list" id="achievementsList">
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <div id="achievementPopup" class="achievement-popup" style="display: none;">
+        <div class="achievement-popup-content">
+            <span class="achievement-close">❌</span>
+            <div class="achievement-popup-icon">🏆</div>
+            <div class="achievement-popup-text">
+                <h3>Osiągnięcie odblokowane!</h3>
+                <p id="achievementPopupName"></p>
+                <p class="achievement-reward">+500💰</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body></html>

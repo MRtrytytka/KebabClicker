@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kebab Clicker</string>
+    <string name="app_version">0.1.0 BETA</string>
+    <string name="creator_credit">Created by N0xifyy</string>
+    <string name="menu_footer">Wersja 0.1.0 BETA • Created by N0xifyy</string>
+    <string name="settings_footer">Kebab Clicker 0.1.0 BETA • Natywny Android • Created by N0xifyy</string>
+
+    <!-- Common -->
+    <string name="back">Wstecz</string>
+    <string name="close">Zamknij</string>
+    <string name="buy">Kup</string>
+    <string name="buy_for">Kup za %1$s</string>
+    <string name="missing_amount">Brakuje %1$s</string>
+    <string name="yes">Tak</string>
+    <string name="cancel">Anuluj</string>
+    <string name="claim">Odbierz</string>
+    <string name="claimed">Odebrano</string>
+    <string name="active_badge">AKTYWNE</string>
+    <string name="upcoming_badge">WKRÓTCE</string>
+    <string name="select">Wybierz</string>
+    <string name="selected">✔ Wybrano</string>
+    <string name="owned_label">Posiadane</string>
+    <string name="unlocked_label">Odblokowana</string>
+    <string name="locked_label">Zablokowana</string>
+    <string name="level_short">Poz. %1$d</string>
+    <string name="level_full">Poziom %1$d</string>
+    <string name="total_per_sec">%1$s • razem +%2$s pkt/s</string>
+    <string name="total_per_click">%1$s • razem +%2$s za klik</string>
+    <string name="remaining_time">Pozostało: %1$s</string>
+    <string name="starts_in">Start za %1$s</string>
+    <string name="ends_at">Koniec: %1$s</string>
+    <string name="date_range">%1$s – %2$s</string>
+
+    <!-- Main Menu -->
+    <string name="kebab_title_top">KEBAB</string>
+    <string name="kebab_title_bottom">CLICKER</string>
+    <string name="btn_play">▶  GRAJ</string>
+    <string name="menu_achievements">🏆  Osiągnięcia</string>
+    <string name="menu_stats">📊  Statystyki</string>
+    <string name="menu_settings">⚙️  Ustawienia</string>
+    <string name="menu_live_event">🎪 Trwa: %1$s</string>
+
+    <!-- Popups -->
+    <string name="offline_title">Witaj z powrotem! 🌯</string>
+    <string name="offline_body">Twoje kebaby pracowały pod Twoją nieobecność:\n+%1$s 💰\n(50%% produkcji, maks. 8 godzin)</string>
+    <string name="offline_ok">Super!</string>
+    <string name="achievement_unlocked_banner">Osiągnięcie odblokowane!</string>
+
+    <!-- Game Screen -->
+    <string name="day_label">☀️ Dzień</string>
+    <string name="night_label">🌙 Noc</string>
+    <string name="weather_sunny">🌤️ Słonecznie</string>
+    <string name="weather_rain">🌧️ Deszcz</string>
+    <string name="weather_frost">❄️ Mróz</string>
+    <string name="weather_snow">🌨️ Śnieg</string>
+    <string name="per_click_chip">👆 +%1$s/klik</string>
+    <string name="per_sec_chip">⏱ +%1$s/s</string>
+    <string name="prestige_chip">⭐ %1$d (+%2$d%%)</string>
+    <string name="nav_upgrades">Ulepszenia</string>
+    <string name="nav_shop">Sklep</string>
+    <string name="nav_events">Wydarzenia</string>
+    <string name="progress_title">📈 Postęp</string>
+    <string name="progress_rebirth">🔄 Rebirth</string>
+    <string name="progress_restaurant">🍽️ Restauracja</string>
+    <string name="progress_prestige">⭐ Prestiż (rebirthy)</string>
+    <string name="progress_achievements">🏆 Osiągnięcia</string>
+    <string name="quick_upgrades_title">⚡ Szybkie ulepszenia</string>
+    <string name="boss_title">🎃 STRASZNY KEBAB BOSS! 🎃</string>
+    <string name="boss_attack">⚔️ Atakuj!</string>
+    <string name="ghost_prank">😈 Psikus!</string>
+    <string name="event_points_label">🏅 %1$s pkt wydarzenia</string>
+    <string name="snowflakes_label">❄️ %1$s Śnieżynek</string>
+    <string name="candies_label">🍬 %1$s Cukierków</string>
+    <string name="quests_progress_label">👻 Zadania: %1$d/5</string>
+    <string name="christmas_banner_cta">🎁 Dzienny Prezent!</string>
+    <string name="christmas_audio_mute">Wycisz dźwięki świąteczne</string>
+    <string name="christmas_audio_unmute">Włącz dźwięki świąteczne</string>
+
+    <!-- Upgrades -->
+    <string name="upgrades_title">⚡ Ulepszenia</string>
+    <string name="upgrades_current">Aktualnie</string>
+    <string name="upgrades_current_click">👆 +%1$s za kliknięcie</string>
+    <string name="upgrades_current_auto">⏱ +%1$s pkt/s (autoklik)</string>
+    <string name="upgrades_core_section">🔥 Podstawowe ulepszenia</string>
+    <string name="upgrades_christmas_section">🎄 Ulepszenia świąteczne (Tylko w evencie)</string>
+    <string name="upgrades_max_level">MAKS. POZIOM</string>
+
+    <string name="upg1_name">Dodatkowa porcja</string>
+    <string name="upg1_desc">+1 punkt za kliknięcie</string>
+    <string name="upg2_name">Sos czosnkowy</string>
+    <string name="upg2_desc">+5 punktów za kliknięcie</string>
+    <string name="upg3_name">Podwójna porcja</string>
+    <string name="upg3_desc">+10 punktów za kliknięcie</string>
+    <string name="upg4_name">Frytki</string>
+    <string name="upg4_desc">+20 punktów za kliknięcie</string>
+    <string name="upg5_name">Menu rodzinne</string>
+    <string name="upg5_desc">+50 punktów za kliknięcie</string>
+    <string name="upg6_name">Kebab gigant</string>
+    <string name="upg6_desc">+100 punktów za kliknięcie</string>
+    <string name="upg_auto_name">Autoklik</string>
+    <string name="upg_auto_desc">+1 punkt/s automatycznie</string>
+
+    <!-- Christmas Upgrades -->
+    <string name="xmas_upg1_name">Świąteczne przyprawy</string>
+    <string name="xmas_upg1_desc">+15%% mocy kliknięć na poziom w czasie Świąt</string>
+    <string name="xmas_upg2_name">Elfi kucharze</string>
+    <string name="xmas_upg2_desc">+15 pkt/s na poziom w czasie Świąt</string>
+    <string name="xmas_upg3_name">Sanie Mikołaja</string>
+    <string name="xmas_upg3_desc">+25%% nagrody ze Złotych Kebabów i Prezentów na poziom</string>
+    <string name="xmas_upg4_name">Magnes Zamieci</string>
+    <string name="xmas_upg4_desc">+1 dodatkowa Śnieżynka przy dropie i szybsze Prezenty</string>
+
+    <!-- Shop -->
+    <string name="shop_title">🛒 Sklep</string>
+    <string name="tab_restaurant">🍽️ Restauracja</string>
+    <string name="tab_rebirth">🔄 Rebirth</string>
+    <string name="tab_christmas">🎄 Święta</string>
+    <string name="tab_event">🎪 Event</string>
+    <string name="tab_halloween">🎃 Halloween</string>
+    <string name="tab_skins">🎨 Skórki</string>
+    <string name="tab_codes">🎫 Kody</string>
+
+    <!-- Restaurant -->
+    <string name="restaurant_title">🏪 Restauracja</string>
+    <string name="restaurant_unlock_desc">Zatrudnij personel: kucharz produkuje punkty, kelner zwiększa kliknięcia, dostawca podbija złote kebaby.</string>
+    <string name="restaurant_unlock_btn">Odblokuj • 💰 %1$s</string>
+    <string name="rest_chef_name">Kucharz</string>
+    <string name="rest_chef_desc">+5 pkt/s</string>
+    <string name="rest_chef_total">Razem: +%1$s pkt/s</string>
+    <string name="rest_waiter_name">Kelner</string>
+    <string name="rest_waiter_desc">+10%% kliknięć</string>
+    <string name="rest_waiter_total">Razem: +%1$d%% do kliknięć</string>
+    <string name="rest_delivery_name">Dostawca</string>
+    <string name="rest_delivery_desc">+20 pkt za Złoty Kebab</string>
+    <string name="rest_delivery_total">Złoty kebab: %1$s pkt bazowo</string>
+
+    <!-- Rebirth & Prestige -->
+    <string name="rebirth_progress_title">Twoje postępy</string>
+    <string name="rebirth_progress_line">🔄 Rebirth: %1$d   ⭐ Prestiż: %2$d</string>
+    <string name="rebirth_prestige_bonus">📈 Bonus prestiżu: +%1$d%% do wszystkich zysków</string>
+    <string name="rebirth_title">🔄 Rebirth</string>
+    <string name="rebirth_desc">Za 5,000 punktów dostajesz 1 punkt rebirthu. Resetuje punkty, ulepszenia i restaurację.</string>
+    <string name="rebirth_desc_scaled">Wydaj %1$s kebabów, aby zdobyć 1 punkt rebirthu. Każdy kolejny rebirth kosztuje 1.2x więcej (+20%%). Resetuje punkty, ulepszenia i restaurację.</string>
+    <string name="rebirth_count_label">Wykonane rebirthy: %1$d</string>
+    <string name="rebirth_next_cost_label">Koszt następnego rebirthu: 💰 %1$s</string>
+    <string name="rebirth_need_more">Brakuje 💰 %1$s</string>
+    <string name="rebirth_ready">Gotowy na Rebirth!</string>
+    <string name="rebirth_btn">Rebirth • 💰 %1$s</string>
+    <string name="prestige_title">⭐ Prestiż</string>
+    <string name="prestige_desc">Za 10 punktów rebirthu dostajesz 1 punkt prestiżu (+10%% do zysków na stałe). Resetuje rebirthy i cały postęp.</string>
+    <string name="prestige_btn">Prestiż • %1$d 🔄</string>
+    <string name="confirm_rebirth_title">Wykonać rebirth?</string>
+    <string name="confirm_prestige_title">Wykonać prestiż?</string>
+    <string name="confirm_reset_run_msg">Punkty, ulepszenia i restauracja zostaną zresetowane.</string>
+
+    <!-- Skins -->
+    <string name="skin_unlock_hint">🔒 Zdobądź w sklepie wydarzeń</string>
+    <string name="skin_default">Klasyczny Kebab</string>
+    <string name="skin_festival">Kebab Festiwalowy</string>
+    <string name="skin_marathon">Kebab Maratoński</string>
+    <string name="skin_weekend">Kebab Smakowy</string>
+    <string name="skin_pumpkin">Skin Dyniowy</string>
+    <string name="skin_ghost">Skin Duch</string>
+    <string name="skin_vampire">Skin Wampir</string>
+    <string name="skin_santa">Kebab Mikołaja</string>
+    <string name="skin_snowman">Kebab Bałwanek</string>
+    <string name="skin_xmastree">Kebab Choinka</string>
+    <string name="skin_newyear">Kebab Fajerwerk</string>
+    <string name="skin_easter">Kebab Wielkanocny</string>
+    <string name="skin_summer">Kebab Plażowy</string>
+
+    <!-- Codes -->
+    <string name="codes_title">🎫 Kody</string>
+    <string name="codes_placeholder">🔑 Wpisz kod</string>
+    <string name="codes_redeem_btn">✅ Zrealizuj kod</string>
+    <string name="codes_hint">📢 Wypatruj kodów sezonowych i eventowych!</string>
+    <string name="code_err_empty">❌ Wpisz kod!</string>
+    <string name="code_err_invalid">❌ Nieprawidłowy lub nieaktywny kod!</string>
+    <string name="code_err_used">❌ Kod już użyty!</string>
+    <string name="code_ok_kebabgod">🎉 Sukces: +1 punkt rebirthu! 🔄</string>
+    <string name="code_ok_update14">🎉 Sukces: +2,000 punktów! 💰</string>
+    <string name="code_ok_combo">🎉 Sukces: x2 kliknięcia na 1 minutę! ⚡</string>
+    <string name="code_ok_halloween">🎃 Sukces: +666 punktów i 50 cukierków! 🍬</string>
+    <string name="code_ok_spooky">🎃 Sukces: x2 punkty na 1 godzinę! ⚡</string>
+    <string name="code_ok_ghosts">🎃 Sukces: +1 punkt rebirthu! 🔄</string>
+    <string name="code_ok_trick">🎃 Sukces: +100 cukierków i +10 duchów! 👻</string>
+    <string name="code_ok_xmas">🎄 Sukces: +50 Śnieżynek i +2,500 punktów! ❄️</string>
+    <string name="code_ok_snowflake">❄️ Sukces: +30 Śnieżynek i x2 kliknięcia na 30 min! ⚡</string>
+    <string name="code_ok_santa">🎅 Sukces: +1 punkt rebirthu i +25 Śnieżynek! 🎁</string>
+
+    <!-- Events Menu -->
+    <string name="events_title">🎪 Wydarzenia</string>
+    <string name="events_active_section">🔥 Aktywne wydarzenia</string>
+    <string name="events_upcoming_section">📅 Nadchodzące wydarzenia</string>
+    <string name="events_none_active_title">Brak aktywnego wydarzenia</string>
+    <string name="events_none_active_desc">Sprawdź harmonogram poniżej — wydarzenia aktywują się automatycznie według czasu na urządzeniu!</string>
+    <string name="events_challenges_title">🎯 Wyzwania i nagrody eventu</string>
+    <string name="events_shop_open">🛒 Otwórz Sklep Eventu</string>
+    <string name="events_christmas_shop_open">🎄 Sklep Świąteczny</string>
+    <string name="events_christmas_upgrades_open">⚡ Ulepszenia Świąt</string>
+    <string name="events_bonuses_label">Aktywne bonusy</string>
+    <string name="events_rewards_preview">Nagrody: %1$s</string>
+    <string name="events_no_active_shop">Brak aktywnego sklepu eventowego. Sprawdź panel Wydarzeń, aby zobaczyć najbliższe daty!</string>
+    <string name="events_schedule_title">📅 Kalendarz wydarzeń</string>
+    <string name="xmas_daily_title">🎁 Dzienny Prezent Adwentowy (Dzień %1$d)</string>
+    <string name="xmas_daily_ready">Odbierz dzisiejszy prezent: +%1$d ❄️ i +%2$s 💰</string>
+    <string name="xmas_daily_claimed">Dzisiejszy prezent odebrany! Wróć jutro po Dzień %1$d.</string>
+    <string name="xmas_inactive_notice">🎄 Event Świąteczny trwa co roku od 1 grudnia (00:00) do 31 grudnia (23:59). Zdobyte skórki, osiągnięcia i stałe błogosławieństwa zostają na zawsze!</string>
+    <string name="hal_inactive_notice">🎃 Event Halloween trwa co roku od 11 października do 1 listopada. Duchy, dyniowe kebaby, cukierki i Straszny Kebab Boss!</string>
+    <string name="hal_quests_title">👻 Zadania (%1$d/5)</string>
+    <string name="hal_boss_hint">Boss pojawia się po wykonaniu 3 zadań.</string>
+
+    <!-- Event Catalog -->
+    <string name="ev_christmas_name">Event Świąteczny</string>
+    <string name="ev_christmas_desc">Zimowa kraina! Opady śniegu, spadające prezenty, świąteczne kebaby, dzienne nagrody adwentowe i ekskluzywne ulepszenia.</string>
+    <string name="ev_christmas_bonus">x2 Kliknięcia • 20%% Szansa Złoty • +2 Pkt Eventu/klik • ❄️ Śnieżynki</string>
+    <string name="ev_christmas_schedule">Co roku: 1 gru (00:00) – 31 gru (23:59)</string>
+
+    <string name="ev_new_year_name">Wydarzenie Noworoczne</string>
+    <string name="ev_new_year_desc">Przywitaj Nowy Rok z fajerwerkowymi kebabami, mnożnikami monet i nagrodami!</string>
+    <string name="ev_new_year_bonus">x2 Kliknięcia • x1.5 Wszystkie Monety • +2 Pkt Eventu/klik</string>
+    <string name="ev_new_year_schedule">Co roku: 1 sty – 7 sty</string>
+
+    <string name="ev_easter_name">Wielkanocne Łowy Kebaba</string>
+    <string name="ev_easter_desc">Wiosenny event wielkanocny z premią kucharzy, złotymi kebabami i wyzwaniami.</string>
+    <string name="ev_easter_bonus">x1.5 Kucharze • 18%% Szansa Złoty • x1.5 Wartość Złotego</string>
+    <string name="ev_easter_schedule">Co roku w okresie Wielkanocy (±7 dni)</string>
+
+    <string name="ev_summer_name">Letni Grill Fest</string>
+    <string name="ev_summer_desc">Gorący sezon grillowy! Kucharze pracują szybciej, a punkty wydarzenia wpadają w słońcu.</string>
+    <string name="ev_summer_bonus">x1.5 Kliknięcia • x1.5 Kucharze • +1 Pkt Eventu/s</string>
+    <string name="ev_summer_schedule">Co roku: 1 lip – 31 sie</string>
+
+    <string name="ev_halloween_name">Event Halloween</string>
+    <string name="ev_halloween_desc">Duchy, nawiedzone kebaby, zadania za cukierki i Straszny Kebab Boss!</string>
+    <string name="ev_halloween_bonus">Straszne Spawny • 🍬 Cukierki • Walka z Bossem • 15%% Złoty</string>
+    <string name="ev_halloween_schedule">Co roku: 11 paź – 1 lis</string>
+
+    <string name="ev_double_coins_name">Event Podwójnych Monet</string>
+    <string name="ev_double_coins_desc">Comiesięczna gorączka monet! Każde kliknięcie i produkcja pasywna daje x2 monet.</string>
+    <string name="ev_double_coins_bonus">x2.0 Wszystkie Monety (Kliki i Pasywne)</string>
+    <string name="ev_double_coins_schedule">Co miesiąc: 1–3 dzień miesiąca</string>
+
+    <string name="ev_golden_kebab_name">Gorączka Złotego Kebaba</string>
+    <string name="ev_golden_kebab_desc">Złote Kebaby pojawiają się znacznie częściej i dają ogromne nagrody!</string>
+    <string name="ev_golden_kebab_bonus">35%% Szansa Złoty • x2.5 Wartość Złotego • +15 Pkt Eventu/Złoty</string>
+    <string name="ev_golden_kebab_schedule">Co miesiąc: 14–16 dzień miesiąca</string>
+
+    <string name="ev_festival_name">Festiwal Kebaba</string>
+    <string name="ev_festival_desc">Festiwal na start tygodnia zwiększający szansę na Złote Kebaby i punkty eventu.</string>
+    <string name="ev_festival_bonus">20%% Szansa Złoty • +10 Pkt Eventu za Złoty Kebab</string>
+    <string name="ev_festival_schedule">Co tydzień: Pon 00:00 – Śr 12:00</string>
+
+    <string name="ev_marathon_name">Kebabowy Maraton</string>
+    <string name="ev_marathon_desc">Maraton klikania w środku tygodnia z podwójnym kliknięciem i punktami za klik.</string>
+    <string name="ev_marathon_bonus">x2 Kliknięcia • +1 Pkt Eventu za kliknięcie</string>
+    <string name="ev_marathon_schedule">Co tydzień: Śr 12:00 – Pt 23:00</string>
+
+    <string name="ev_weekend_name">Weekendowy Bonus</string>
+    <string name="ev_weekend_desc">Weekendowy szał kuchni! Kucharze produkują x3 i dają pasywne punkty eventu.</string>
+    <string name="ev_weekend_bonus">x3 Kucharze • +2 Pkt Eventu/s</string>
+    <string name="ev_weekend_schedule">Co tydzień: Sob 00:00 – Nie 23:59</string>
+
+    <!-- Event Shop Items -->
+    <string name="shop_item_skin_desc">Odblokowuje i zakłada tę ekskluzywną skórkę</string>
+    <string name="shop_item_mult24h_name">Mnożnik x2 (24h)</string>
+    <string name="shop_item_mult24h_desc">Podwaja punkty za kliknięcie na 24 godziny</string>
+    <string name="shop_item_decor_name">Dekoracje (+10%% Kucharz)</string>
+    <string name="shop_item_decor_desc">Kucharze na stałe produkują o 10%% więcej</string>
+    <string name="shop_item_auto24h_name">+5 pkt/s Auto (24h)</string>
+    <string name="shop_item_auto24h_desc">+5 punktów na sekundę przez 24 godziny</string>
+    <string name="shop_item_gold_name">+50%% Złoty Kebab</string>
+    <string name="shop_item_gold_desc">Złote kebaby dają o 50%% więcej punktów</string>
+    <string name="shop_item_rebirth_name">+1 Punkt Rebirthu</string>
+    <string name="shop_item_rebirth_desc">Natychmiast +1 punkt rebirthu</string>
+    <string name="shop_item_click20_name">+20%% Kliknięcia</string>
+    <string name="shop_item_click20_desc">Zwiększa bazową moc kliknięcia o 20%%</string>
+
+    <!-- Christmas Shop Items -->
+    <string name="xmas_shop_cocoa_name">☕ Gorące Kakao (24h)</string>
+    <string name="xmas_shop_cocoa_desc">Moc kliknięć x2.5 na 24 godziny</string>
+    <string name="xmas_shop_jingle_name">🔔 Dzwonki Auto (1h)</string>
+    <string name="xmas_shop_jingle_desc">+25 pkt/s automatycznie przez 1 godzinę</string>
+    <string name="xmas_shop_star_name">🌟 Błogosławieństwo Gwiazdy</string>
+    <string name="xmas_shop_star_desc">Stałe +5 do produkcji Kucharza (zostaje na zawsze!)</string>
+
+    <!-- Halloween Shop & Quests -->
+    <string name="hal_shop_boost_name">⚡ Boost Halloween (24h)</string>
+    <string name="hal_shop_boost_desc">Punkty za kliknięcie x1.5 na 24 godziny</string>
+    <string name="hal_shop_chef_name">👨‍🍳 Straszny Kucharz</string>
+    <string name="hal_shop_chef_desc">Kucharze produkują +10 pkt/s więcej</string>
+    <string name="quest_candies100">Zbierz 100 cukierków</string>
+    <string name="quest_ghosts50">Pokonaj 50 duchów</string>
+    <string name="quest_clicks666">Kliknij kebab 666 razy</string>
+    <string name="quest_boss">Pokonaj Strasznego Kebab Bossa</string>
+    <string name="quest_rebirth">Wykonaj rebirth</string>
+
+    <!-- Event Challenges -->
+    <string name="ch_xmas_login">Zagraj w trakcie Eventu Świątecznego (+25❄️, +500💰)</string>
+    <string name="ch_xmas_clicks250">Kliknij 250 razy w grudniu (+40❄️, +2,500💰)</string>
+    <string name="ch_xmas_kebabs10k">Zdobądź 10,000 kebabów w grudniu (+60❄️, +1🔄)</string>
+    <string name="ch_xmas_gifts10">Zbierz 10 Świątecznych Prezentów (+80❄️, 1h x2⚡)</string>
+    <string name="ch_xmas_upgrades3">Kup 3 Ulepszenia Świąteczne (+100❄️, +10,000💰)</string>
+    <string name="ch_xmas_clicks1500">Kliknij 1,500 razy w grudniu (+150❄️ i Skin Mikołaja 🎅)</string>
+    <string name="ch_ev_login">Odwiedź ten event (+100🏅, +500💰)</string>
+    <string name="ch_ev_clicks150">Kliknij 150 razy w evencie (+250🏅, +1,500💰)</string>
+    <string name="ch_ev_kebabs5k">Zdobądź 5,000 kebabów w evencie (+400🏅, 30m x2⚡)</string>
+    <string name="ch_ev_golden3">Złap 3 Złote Kebaby w evencie (+500🏅, +5,000💰)</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">🏆 Osiągnięcia</string>
+    <string name="achievements_unlocked_count">Odblokowano: %1$d/%2$d</string>
+    <string name="achievements_unlocked_at">✅ Odblokowano: %1$s</string>
+    <string name="ach_cat_basic">Podstawowe</string>
+    <string name="ach_cat_kebabs">Kebaby</string>
+    <string name="ach_cat_progress">Postęp</string>
+    <string name="ach_cat_buildings">Budynki</string>
+    <string name="ach_cat_upgrades">Ulepszenia</string>
+    <string name="ach_cat_points">Punkty</string>
+    <string name="ach_cat_special">Specjalne</string>
+    <string name="ach_cat_christmas">Święta</string>
+
+    <string name="ach_firstClick_name">Pierwszy Klik</string>
+    <string name="ach_firstClick_desc">Kliknij kebab po raz pierwszy</string>
+    <string name="ach_hundredClicks_name">Setka</string>
+    <string name="ach_hundredClicks_desc">Kliknij kebab 100 razy</string>
+    <string name="ach_thousandClicks_name">Tysiąc</string>
+    <string name="ach_thousandClicks_desc">Kliknij kebab 1,000 razy</string>
+    <string name="ach_goldenKebab_name">Złoty</string>
+    <string name="ach_goldenKebab_desc">Kliknij złoty kebab</string>
+    <string name="ach_goldenMaster_name">Mistrz Złotych</string>
+    <string name="ach_goldenMaster_desc">Kliknij 10 złotych kebabów</string>
+    <string name="ach_legendary_name">Legenda</string>
+    <string name="ach_legendary_desc">Kliknij legendarnego kebaba</string>
+    <string name="ach_rebirth_name">Odrodzenie</string>
+    <string name="ach_rebirth_desc">Wykonaj 1 rebirth</string>
+    <string name="ach_rebirthMaster_name">Mistrz Rebirthu</string>
+    <string name="ach_rebirthMaster_desc">Wykonaj 5 rebirthów</string>
+    <string name="ach_prestige_name">Prestiż</string>
+    <string name="ach_prestige_desc">Wykonaj 1 prestiż</string>
+    <string name="ach_restaurant_name">Restauracja</string>
+    <string name="ach_restaurant_desc">Odblokuj restaurację</string>
+    <string name="ach_upgradeMaster_name">Mistrz Ulepszeń</string>
+    <string name="ach_upgradeMaster_desc">Kup 10 ulepszeń</string>
+    <string name="ach_pointMillion_name">Milioner</string>
+    <string name="ach_pointMillion_desc">Zdobądź 1,000,000 punktów</string>
+    <string name="ach_halloween_name">Mistrz Halloween</string>
+    <string name="ach_halloween_desc">Weź udział w evencie Halloween</string>
+    <string name="ach_xmas_wonder_name">Zimowa Kraina</string>
+    <string name="ach_xmas_wonder_desc">Zagraj w trakcie Eventu Świątecznego (1–31 gru)</string>
+    <string name="ach_xmas_gifts_name">Kolekcjoner Prezentów</string>
+    <string name="ach_xmas_gifts_desc">Zbierz 10 Świątecznych Prezentów</string>
+    <string name="ach_xmas_upgrades_name">Pomocnik Mikołaja</string>
+    <string name="ach_xmas_upgrades_desc">Kup 5 Ulepszeń Świątecznych</string>
+    <string name="ach_xmas_master_name">Legenda Świąt</string>
+    <string name="ach_xmas_master_desc">Odbierz 4 wyzwania Eventu Świątecznego</string>
+
+    <!-- Stats -->
+    <string name="stats_title">📊 Statystyki</string>
+    <string name="stat_total_points">Łącznie punktów</string>
+    <string name="stat_current_points">Aktualne punkty</string>
+    <string name="stat_clicks">Kliknięcia</string>
+    <string name="stat_play_time">Czas gry</string>
+    <string name="stat_per_click">Punkty / klik</string>
+    <string name="stat_per_sec">Punkty / s</string>
+    <string name="stat_golden">Złote kebaby</string>
+    <string name="stat_legendary">Legendarne kebaby</string>
+    <string name="stat_rebirth_cur">Rebirth (obecnie)</string>
+    <string name="stat_rebirth_done">Wykonane rebirthy</string>
+    <string name="stat_prestige">Prestiż</string>
+    <string name="stat_upgrades">Kupione ulepszenia</string>
+    <string name="stat_restaurant">Restauracja</string>
+    <string name="stat_event_points">Punkty wydarzeń</string>
+    <string name="stat_snowflakes">Śnieżynki (Święta)</string>
+    <string name="stat_xmas_gifts">Świąteczne Prezenty</string>
+    <string name="stat_candies">Cukierki (Halloween)</string>
+    <string name="stat_ghosts">Pokonane duchy</string>
+    <string name="stat_codes">Użyte kody</string>
+    <string name="stat_achievements">Osiągnięcia</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">⚙️ Ustawienia</string>
+    <string name="settings_audio_section">🎛️ Dźwięk i wibracje</string>
+    <string name="settings_sound">🔊 Dźwięki</string>
+    <string name="settings_music">🎵 Muzyka w tle</string>
+    <string name="settings_xmas_music_mute">🎄 Wycisz muzykę i dzwonki świąteczne</string>
+    <string name="settings_xmas_music_desc">Wycisza świąteczne melodie i efekty dzwonków w grudniu</string>
+    <string name="settings_vibration">📳 Wibracje</string>
+    <string name="settings_language_section">🌐 Język / Language</string>
+    <string name="settings_language_desc">Zmienia język całej aplikacji natychmiast bez restartu</string>
+    <string name="settings_about_section">ℹ️ O grze i autorze</string>
+    <string name="settings_about_app">Kebab Clicker</string>
+    <string name="settings_about_version">Wersja: 0.1.0 BETA</string>
+    <string name="settings_about_tech">Natywny Android • Kotlin • Jetpack Compose • Material 3</string>
+    <string name="settings_reset_title">🗑️ Reset gry</string>
+    <string name="settings_reset_desc">Usuwa cały postęp, ulepszenia, osiągnięcia, postęp wydarzeń i użyte kody.</string>
+    <string name="settings_reset_btn">Resetuj postęp</string>
+    <string name="settings_reset_confirm_title">❓ Zresetować grę?</string>
+    <string name="settings_reset_confirm_msg">Wszystkie postępy przepadną! 🗑️</string>
+    <string name="settings_reset_confirm_btn">Resetuj</string>
+
+    <!-- Notifications -->
+    <string name="settings_notif_section">🔔 Powiadomienia</string>
+    <string name="settings_notif_master">Włącz wszystkie powiadomienia</string>
+    <string name="settings_notif_inactivity">Przypomnienie po 8h nieaktywności</string>
+    <string name="settings_notif_events">Powiadomienia o wydarzeniach</string>
+    <string name="settings_notif_achievements">Powiadomienia o osiągnięciach</string>
+    <string name="settings_notif_rewards">Powiadomienia o nagrodach specjalnych</string>
+    <string name="settings_notif_updates">Powiadomienia o aktualizacjach gry</string>
+    <string name="settings_notif_perm_missing">Brak zgody na powiadomienia. Włącz ją, aby otrzymywać przypomnienia w tle.</string>
+    <string name="settings_notif_perm_btn">Zezwól na powiadomienia</string>
+    <string name="settings_notif_perm_denied">Powiadomienia są zablokowane w systemie — gra działa dalej normalnie.</string>
+
+    <string name="notif_ch_inactivity_name">Przypomnienia o powrocie</string>
+    <string name="notif_ch_inactivity_desc">Przypomina o powrocie po 8 godzinach nieobecności</string>
+    <string name="notif_ch_events_name">Wydarzenia specjalne</string>
+    <string name="notif_ch_events_desc">Informuje o starcie i końcu wydarzeń limitowanych oraz Świąt</string>
+    <string name="notif_ch_achievements_name">Osiągnięcia</string>
+    <string name="notif_ch_achievements_desc">Powiadamia o odblokowaniu nowych osiągnięć</string>
+    <string name="notif_ch_rewards_name">Nagrody specjalne</string>
+    <string name="notif_ch_rewards_desc">Przypomina o nieodebranych prezentach adwentowych i nagrodach</string>
+    <string name="notif_ch_updates_name">Aktualizacje gry</string>
+    <string name="notif_ch_updates_desc">Ważne nowości i informacje o wersji</string>
+
+    <string name="notif_inactivity_title">Kebab Clicker</string>
+    <string name="notif_inactivity_body">Minęło 8 godzin! Wróć i rozwijaj swoje kebabowe imperium!</string>
+    <string name="notif_xmas_start_title">🎄 Event Świąteczny już trwa!</string>
+    <string name="notif_xmas_start_body">Opady śniegu, codzienne prezenty adwentowe i świąteczne nagrody aż do 31 grudnia!</string>
+    <string name="notif_event_start_title">%1$s %2$s już aktywne!</string>
+    <string name="notif_event_start_body">Wejdź do gry i zgarnij limitowane bonusy oraz nagrody!</string>
+    <string name="notif_event_ending_title">⏰ %1$s %2$s wkrótce się kończy!</string>
+    <string name="notif_event_ending_body">Zostało mniej niż 12 godzin na odebranie nagród z wydarzenia!</string>
+    <string name="notif_achievement_title">🏆 Osiągnięcie odblokowane!</string>
+    <string name="notif_achievement_body">%1$s %2$s (+%3$s 💰)</string>
+    <string name="notif_reward_title">🎁 Nagroda specjalna dostępna!</string>
+    <string name="notif_reward_body_xmas_daily">Twój Dzienny Prezent Adwentowy czeka! Odbierz Śnieżynki i kebaby.</string>
+    <string name="notif_reward_body_challenge">Masz nieodebrane nagrody z wyzwań wydarzeń w Kebab Clicker!</string>
+    <string name="notif_update_title">🌯 Kebab Clicker 0.1.0 BETA</string>
+    <string name="notif_update_body">Skalowanie Rebirth 1.2x, rozbudowane wydarzenia i system powiadomień już dostępne!</string>
+</resources>
