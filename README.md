@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Platform-Android-green?logo=android" />
   <img src="https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin" />
   <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-blue" />
-  <img src="https://img.shields.io/badge/Version-2.0-orange" />
+  <img src="https://img.shields.io/badge/Version-0.1.0%20beta-orange?" />
   <img src="https://img.shields.io/badge/Status-In%20Development-yellow" />
   <img src="https://img.shields.io/badge/License-Proprietary-red" />
 </p>
